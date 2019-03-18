@@ -1,6 +1,4 @@
-![SKF-Logo](logo.svg)
-
-# OWASP security knowledge framework labs
+![SKF-Logo](banner.jpg)
 
 Here we find all the labs and write-ups for the security knowledge framework!
 These labs are correlated to knowledge-base id's which are on their place 
